@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+pandas
+numpy
+plotly
+python-multipart
+openai
+python-dotenv
